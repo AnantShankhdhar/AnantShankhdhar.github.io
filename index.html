@@ -66,6 +66,11 @@ h3 { font-size: 19px; font-weight: 600; line-height: 1.4; text-wrap: balance; }
 .still { display: block; margin-bottom: 20px; }
 .still img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
 
+figure { margin: 24px 0 0; }
+figure a { display: block; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.5; text-wrap: pretty; }
+
 .job { display: flex; justify-content: space-between; align-items: baseline; gap: 0 24px; }
 .job .meta { flex: none; }
 
@@ -130,6 +135,14 @@ footer { padding: 24px 0 72px; border-top: 1px solid var(--rule); color: var(--m
       <p class="meta">FEVER Workshop at ACL, 2022</p>
       <p class="body">Introduces a multilingual tabular NLI dataset extending InfoTabS to ten languages, with machine-translation and cross-lingual baselines for tabular reasoning.</p>
       <p class="refs"><a href="https://aclanthology.org/2022.fever-1.7/">Abstract</a><a href="https://aclanthology.org/2022.fever-1.7.pdf">PDF</a><a href="https://xinfotabs.github.io/">Project page</a></p>
+      <figure>
+        <a href="images/xinfotabs-example.webp"><img src="images/xinfotabs-example.webp" width="1604" height="654" loading="lazy" alt="A table about boxing in English and French, with hypotheses in five languages labelled contradiction, entailment or neutral."></a>
+        <figcaption>An example from the dataset: one table in English and French, with hypotheses in five languages and their labels.</figcaption>
+      </figure>
+      <figure>
+        <a href="images/xinfotabs-pipeline.webp"><img src="images/xinfotabs-pipeline.webp" width="2122" height="720" loading="lazy" alt="Pipeline diagram: a table is split into rows, named entities are highlighted, context is added, the rows are translated, and the table is rebuilt in French."></a>
+        <figcaption>The table translation pipeline, from an English table to its French counterpart.</figcaption>
+      </figure>
     </article>
   </div>
 </section>
